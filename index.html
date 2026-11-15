@@ -74,10 +74,11 @@ h2{font:700 24px/1.1 var(--display);margin:4px 0 10px}
 .presc span{font-size:11px;color:var(--muted)}
 .cue{font-size:13px;color:var(--muted)}
 .sets{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.set{display:flex;align-items:center;gap:6px;background:var(--sunk);border-radius:10px;padding:4px 4px 4px 10px}
-.set label{font-size:12px;color:var(--muted);font-weight:600}
-.set input{width:64px;text-align:center;font:600 16px var(--body)}
-.set i{font-style:normal;font-size:12px;color:var(--muted);padding-right:6px}
+.sets{display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:6px;background:var(--sunk);border-radius:12px;padding:8px}
+.set{display:flex;flex-direction:column;gap:2px;min-width:0}
+.set label{font-size:11px;color:var(--muted);font-weight:600;text-align:center}
+.set input{text-align:center;font:600 16px var(--body);padding:8px 4px}
+.kgh{font-size:12px;color:var(--muted);font-weight:600}
 .last{font-size:12px;color:var(--muted)}
 input,select,textarea{font:16px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:8px 10px;width:100%;min-width:0}
 textarea{min-height:60px;resize:vertical}
@@ -196,7 +197,9 @@ function curWeek(b){ for(var w=0;w<b.weeks;w++) if(!weekDone(b,w)) return w; ret
 function blockDone(b){ for(var w=0;w<b.weeks;w++) if(!weekDone(b,w)) return false; return true; }
 function pickBlock(){ for(var i=0;i<S.blocks.length;i++) if(!blockDone(S.blocks[i])) return S.blocks[i]; return S.blocks[S.blocks.length-1]; }
 function logOf(b,e,w){ return (((S.logs[b.id]||{})[e.id]||{})[w])||[]; }
-function setLog(bid,eid,w,v){ var a=S.logs[bid]=S.logs[bid]||{}, b2=a[eid]=a[eid]||{}; b2[w]=[v]; }
+function setLog(bid,eid,w,i,v){ var a=S.logs[bid]=S.logs[bid]||{}, b2=a[eid]=a[eid]||{}, s=b2[w]=b2[w]||[]; while(s.length<=i) s.push(""); s[i]=v; }
+function nSets(p){ var m=/^\s*(\d+)\s*[x×]/i.exec(p||""); return m?Math.min(+m[1],10):1; }
+function lastWeek(b,e,w){ for(var k=w-1;k>=0;k--){ if(best(logOf(b,e,k))!=null) return logOf(b,e,k); } return null; }
 function doneOf(b,s,w){ return ((S.done[b.id]||{})[s.id]||{})[w]||""; }
 function best(arr){ var m=null; (arr||[]).forEach(function(v){ var n=parseFloat(v); if(!isNaN(n)&&(m==null||n>m)) m=n; }); return m; }
 function fmt(n){ return n==null?"–":(Math.round(n*10)/10).toString(); }
@@ -230,9 +233,10 @@ function train(){
       h+='<div class="card ex"><div class="hd"><span class="code">'+esc(e.code||"•")+'</span><div class="name">'+esc(e.name)+(e.short?'<em>Short</em>':"")+'</div><div class="presc"><b>'+esc(p||"–")+'</b><span>'+(e.rest?"rest "+esc(e.rest):"")+'</span></div></div>';
       if(e.cue) h+='<div class="cue">'+esc(e.cue)+'</div>';
       if(e.log){
-        var pb=lastBest(b,e,w), cb=best(logOf(b,e,w));
-        h+='<div class="sets"><div class="set"><label for="l-'+e.id+'">Weight</label><input id="l-'+e.id+'" inputmode="decimal" data-log="'+b.id+'|'+e.id+'|'+w+'" value="'+esc(cb!=null?cb:"")+'" placeholder="'+esc(pb!=null?fmt(pb):"")+'"><i>kg</i></div>'+
-          (pb!=null?'<span class="last">Last time '+fmt(pb)+' kg</span>':"")+'</div>';
+        var n=nSets(p), cur=logOf(b,e,w), lw=lastWeek(b,e,w);
+        h+='<div class="kgh">Weight per set (kg)'+(lw?' · last time '+lw.filter(function(v){return v!==""&&v!=null;}).join(" / "):"")+'</div><div class="sets">';
+        for(var si2=0;si2<n;si2++) h+='<div class="set"><label for="l-'+e.id+'-'+si2+'">Set '+(si2+1)+'</label><input id="l-'+e.id+'-'+si2+'" inputmode="decimal" data-log="'+b.id+'|'+e.id+'|'+w+'|'+si2+'" value="'+esc(cur[si2]!=null?cur[si2]:"")+'" placeholder="'+esc(lw&&lw[si2]!=null?lw[si2]:"")+'"></div>';
+        h+='</div>';
       }
       h+='</div>';
     });
@@ -256,7 +260,7 @@ function train(){
   return h+'</div><p class="sub" style="margin-top:14px;text-align:center">Do the sessions in any order, whenever suits you. Once they’re all ticked off, the next week opens.</p><button class="coachlink" data-tab="coach">Coach settings and backup</button>';
 }
 function progress(){
-  var b=blk(), h='<h2>Progress</h2><p class="sub">Weight used each week, '+esc(b.name)+'</p>', any=false;
+  var b=blk(), h='<h2>Progress</h2><p class="sub">Heaviest set each week, '+esc(b.name)+'</p>', any=false;
   b.sessions.forEach(function(s){
     var rows=s.exercises.filter(function(e){return e.log;});
     if(!rows.length) return;
@@ -401,7 +405,7 @@ document.addEventListener("click",function(ev){
 document.addEventListener("toggle",function(ev){ var d=ev.target; if(d.matches&&d.matches("details.ex-ed")&&d.open) UI.openEx=d.dataset.exid; },true);
 document.addEventListener("input",function(ev){
   var t=ev.target;
-  if(t.dataset.log){ var p=t.dataset.log.split("|"); setLog(p[0],p[1],+p[2],t.value.replace(",",".")); save(); return; }
+  if(t.dataset.log){ var p=t.dataset.log.split("|"); setLog(p[0],p[1],+p[2],+(p[3]||0),t.value.replace(",",".")); save(); return; }
   if(t.dataset.b){ setP(t.dataset.b,t.value); changed(); save();
     var dd=t.closest("details.ex-ed");
     if(dd&&/\.name$/.test(t.dataset.b)) dd.querySelector(".exn").textContent=t.value||"New exercise";
