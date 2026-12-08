@@ -1,1 +1,585 @@
-{"ver": 2, "athlete": "Millie", "blocks": [{"id": "b1", "name": "Block 1: Return to gym", "weeks": 4, "effort": ["Easy (4 left)", "Steady (3 left)", "Working (2 left)", "Easy (4 left)"], "sessions": [{"id": "sA", "name": "Session A", "note": "Legs and pulling.", "exercises": [{"id": "a0", "code": "WU", "name": "Warm-up (8 min)", "cue": "SkiErg 3 min easy, then 1 round: world's greatest stretch x3/side, glute bridge x10, band pull-apart x15, pogo hops x15.", "presc": ["1 round", "1 round", "1 round", "1 round"], "rest": "", "log": false, "short": false}, {"id": "a1", "code": "1", "name": "Countermovement jump", "cue": "Jump as high as you can, land soft and hold the landing for 2 s. Step back and reset each rep.", "presc": ["3x3", "3x4", "3x4", "2x3"], "rest": "60 s", "log": false, "short": false}, {"id": "a2", "code": "2a", "name": "Goblet squat", "cue": "Elbows inside knees, sit down between your heels, chest tall.", "presc": ["2x8", "3x8", "3x8", "2x8"], "rest": "", "log": true, "short": true}, {"id": "a3", "code": "2b", "name": "Single-arm DB row", "cue": "Bench supported. Pull elbow towards your hip, pause 1 s at the top. Reps are per side.", "presc": ["2x8", "3x8", "3x8", "2x8"], "rest": "60 s", "log": true, "short": true}, {"id": "a4", "code": "3a", "name": "DB Romanian deadlift", "cue": "Soft knees, push hips back, flat back, dumbbells slide close to your legs.", "presc": ["2x8", "3x8", "3x8", "2x8"], "rest": "", "log": true, "short": true}, {"id": "a5", "code": "3b", "name": "Split squat", "cue": "Back knee to just above the floor, front heel stays down. Reps are per side.", "presc": ["2x6", "3x6", "3x8", "2x6"], "rest": "60 s", "log": true, "short": true}, {"id": "a6", "code": "4a", "name": "Dead bug", "cue": "Low back stays pressed into the floor, breathe out as you reach. Reps are per side.", "presc": ["2x6", "2x8", "3x8", "2x6"], "rest": "", "log": false, "short": false}, {"id": "a7", "code": "4b", "name": "Side plank", "cue": "Straight line ear to ankle, top hip up. Time is per side.", "presc": ["2x15s", "2x20s", "3x25s", "2x15s"], "rest": "30 s", "log": false, "short": false}, {"id": "a8", "code": "CD", "name": "Cool-down", "cue": "Bike 3 min easy, then stretch anything that feels tight.", "presc": ["3 min", "3 min", "3 min", "3 min"], "rest": "", "log": false, "short": false}]}, {"id": "sB", "name": "Session B", "note": "If you are swimming the same day, do this one before the pool and keep it crisp.", "exercises": [{"id": "b0", "code": "WU", "name": "Warm-up (8 min)", "cue": "Assault bike 3 min easy, then 1 round: cat-camel x6, band external rotation x12/side, scap push-up x8, lateral lunge x5/side.", "presc": ["1 round", "1 round", "1 round", "1 round"], "rest": "", "log": false, "short": false}, {"id": "b1", "code": "1", "name": "Kettlebell swing", "cue": "Snap the hips, arms just guide the bell, stop at chest height.", "presc": ["3x6", "3x8", "3x8", "2x6"], "rest": "60 s", "log": true, "short": false}, {"id": "b2", "code": "2a", "name": "Incline push-up", "cue": "Bar in rack or bench. Body in a straight line, lower for 2 s, chest to the bar. Lower the bar as it gets easy.", "presc": ["2x8", "3x8", "3x10", "2x8"], "rest": "", "log": false, "short": true}, {"id": "b3", "code": "2b", "name": "Inverted row", "cue": "Bar in rack. Squeeze shoulder blades together, chest to the bar. At home: band-assisted pull-up 3x4.", "presc": ["2x6", "3x6", "3x8", "2x6"], "rest": "60 s", "log": false, "short": true}, {"id": "b4", "code": "3a", "name": "DB reverse lunge", "cue": "Step back, back knee to just above the floor, drive through the front foot. Reps are per side.", "presc": ["2x6", "3x6", "3x8", "2x6"], "rest": "", "log": true, "short": true}, {"id": "b5", "code": "3b", "name": "Half-kneeling single-arm DB press", "cue": "Ribs down, press up and slightly forward. Pain-free range only. Reps are per side.", "presc": ["2x8", "3x8", "3x8", "2x8"], "rest": "60 s", "log": true, "short": false}, {"id": "b6", "code": "4a", "name": "Bottoms-up KB carry", "cue": "Light KB (6 to 8 kg) held upside down at shoulder height, elbow at 90, wrist straight. Walk slowly and don't let the bell wobble. Distance is per side.", "presc": ["2x15m", "2x20m", "3x20m", "2x15m"], "rest": "", "log": true, "short": false}, {"id": "b7", "code": "4b", "name": "Pallof press", "cue": "Stand side-on to the band, press out and hold 2 s without twisting. Reps are per side.", "presc": ["2x8", "2x10", "3x10", "2x8"], "rest": "", "log": false, "short": false}, {"id": "b8", "code": "4c", "name": "Suitcase carry", "cue": "One heavy DB or KB, walk tall without leaning. Distance is per side.", "presc": ["2x20m", "2x20m", "3x20m", "2x20m"], "rest": "45 s", "log": true, "short": false}]}]}]}
+{
+ "ver": 1796715152721,
+ "athlete": "Millie",
+ "blocks": [
+  {
+   "id": "b1",
+   "name": "Block 1: Return to gym",
+   "weeks": 4,
+   "effort": [
+    "Easy (4 left)",
+    "Steady (3 left)",
+    "Working (2 left)",
+    "Easy (4 left)"
+   ],
+   "sessions": [
+    {
+     "id": "sA",
+     "name": "Session A",
+     "note": "Legs and pulling.",
+     "exercises": [
+      {
+       "id": "a0",
+       "code": "WU",
+       "name": "Warm-up (8 min)",
+       "cue": "SkiErg 3 min easy, then 1 round: world's greatest stretch x3/side, glute bridge x10, band pull-apart x15, pogo hops x15.",
+       "presc": [
+        "1 round",
+        "1 round",
+        "1 round",
+        "1 round"
+       ],
+       "rest": "",
+       "log": false,
+       "short": false
+      },
+      {
+       "id": "a1",
+       "code": "1",
+       "name": "Countermovement jump",
+       "cue": "Jump as high as you can, land soft and hold the landing for 2 s. Step back and reset each rep.",
+       "presc": [
+        "3x3",
+        "3x4",
+        "3x4",
+        "2x3"
+       ],
+       "rest": "60 s",
+       "log": false,
+       "short": false
+      },
+      {
+       "id": "a2",
+       "code": "2a",
+       "name": "Goblet squat",
+       "cue": "Elbows inside knees, sit down between your heels, chest tall.",
+       "presc": [
+        "2x8",
+        "3x8",
+        "3x8",
+        "2x8"
+       ],
+       "rest": "",
+       "log": true,
+       "short": true
+      },
+      {
+       "id": "a3",
+       "code": "2b",
+       "name": "Single-arm DB row",
+       "cue": "Bench supported. Pull elbow towards your hip, pause 1 s at the top. Reps are per side.",
+       "presc": [
+        "2x8",
+        "3x8",
+        "3x8",
+        "2x8"
+       ],
+       "rest": "60 s",
+       "log": true,
+       "short": true
+      },
+      {
+       "id": "a4",
+       "code": "3a",
+       "name": "DB Romanian deadlift",
+       "cue": "Soft knees, push hips back, flat back, dumbbells slide close to your legs.",
+       "presc": [
+        "2x8",
+        "3x8",
+        "3x8",
+        "2x8"
+       ],
+       "rest": "",
+       "log": true,
+       "short": true
+      },
+      {
+       "id": "a5",
+       "code": "3b",
+       "name": "Split squat",
+       "cue": "Back knee to just above the floor, front heel stays down. Reps are per side.",
+       "presc": [
+        "2x6",
+        "3x6",
+        "3x8",
+        "2x6"
+       ],
+       "rest": "60 s",
+       "log": true,
+       "short": true
+      },
+      {
+       "id": "a6",
+       "code": "4a",
+       "name": "Dead bug",
+       "cue": "Low back stays pressed into the floor, breathe out as you reach. Reps are per side.",
+       "presc": [
+        "2x6",
+        "2x8",
+        "3x8",
+        "2x6"
+       ],
+       "rest": "",
+       "log": false,
+       "short": false
+      },
+      {
+       "id": "a7",
+       "code": "4b",
+       "name": "Side plank",
+       "cue": "Straight line ear to ankle, top hip up. Time is per side.",
+       "presc": [
+        "2x15s",
+        "2x20s",
+        "3x25s",
+        "2x15s"
+       ],
+       "rest": "30 s",
+       "log": false,
+       "short": false
+      },
+      {
+       "id": "a8",
+       "code": "CD",
+       "name": "Cool-down",
+       "cue": "Bike 3 min easy, then stretch anything that feels tight.",
+       "presc": [
+        "3 min",
+        "3 min",
+        "3 min",
+        "3 min"
+       ],
+       "rest": "",
+       "log": false,
+       "short": false
+      }
+     ]
+    },
+    {
+     "id": "sB",
+     "name": "Session B",
+     "note": "If you are swimming the same day, do this one before the pool and keep it crisp.",
+     "exercises": [
+      {
+       "id": "b0",
+       "code": "WU",
+       "name": "Warm-up (8 min)",
+       "cue": "Assault bike 3 min easy, then 1 round: cat-camel x6, band external rotation x12/side, scap push-up x8, lateral lunge x5/side.",
+       "presc": [
+        "1 round",
+        "1 round",
+        "1 round",
+        "1 round"
+       ],
+       "rest": "",
+       "log": false,
+       "short": false
+      },
+      {
+       "id": "b1",
+       "code": "1",
+       "name": "Kettlebell swing",
+       "cue": "Snap the hips, arms just guide the bell, stop at chest height.",
+       "presc": [
+        "3x6",
+        "3x8",
+        "3x8",
+        "2x6"
+       ],
+       "rest": "60 s",
+       "log": true,
+       "short": false
+      },
+      {
+       "id": "b2",
+       "code": "2a",
+       "name": "Incline push-up",
+       "cue": "Bar in rack or bench. Body in a straight line, lower for 2 s, chest to the bar. Lower the bar as it gets easy.",
+       "presc": [
+        "2x8",
+        "3x8",
+        "3x10",
+        "2x8"
+       ],
+       "rest": "",
+       "log": false,
+       "short": true
+      },
+      {
+       "id": "b3",
+       "code": "2b",
+       "name": "Inverted row",
+       "cue": "Bar in rack. Squeeze shoulder blades together, chest to the bar. At home: band-assisted pull-up 3x4.",
+       "presc": [
+        "2x6",
+        "3x6",
+        "3x8",
+        "2x6"
+       ],
+       "rest": "60 s",
+       "log": false,
+       "short": true
+      },
+      {
+       "id": "b4",
+       "code": "3a",
+       "name": "DB reverse lunge",
+       "cue": "Step back, back knee to just above the floor, drive through the front foot. Reps are per side.",
+       "presc": [
+        "2x6",
+        "3x6",
+        "3x8",
+        "2x6"
+       ],
+       "rest": "",
+       "log": true,
+       "short": true
+      },
+      {
+       "id": "b5",
+       "code": "3b",
+       "name": "Half-kneeling single-arm DB press",
+       "cue": "Ribs down, press up and slightly forward. Pain-free range only. Reps are per side.",
+       "presc": [
+        "2x8",
+        "3x8",
+        "3x8",
+        "2x8"
+       ],
+       "rest": "60 s",
+       "log": true,
+       "short": false
+      },
+      {
+       "id": "b6",
+       "code": "4a",
+       "name": "Bottoms-up KB carry",
+       "cue": "Light KB (6 to 8 kg) held upside down at shoulder height, elbow at 90, wrist straight. Walk slowly and don't let the bell wobble. Distance is per side.",
+       "presc": [
+        "2x15m",
+        "2x20m",
+        "3x20m",
+        "2x15m"
+       ],
+       "rest": "",
+       "log": true,
+       "short": false
+      },
+      {
+       "id": "b7",
+       "code": "4b",
+       "name": "Pallof press",
+       "cue": "Stand side-on to the band, press out and hold 2 s without twisting. Reps are per side.",
+       "presc": [
+        "2x8",
+        "2x10",
+        "3x10",
+        "2x8"
+       ],
+       "rest": "",
+       "log": false,
+       "short": false
+      },
+      {
+       "id": "b8",
+       "code": "4c",
+       "name": "Suitcase carry",
+       "cue": "One heavy DB or KB, walk tall without leaning. Distance is per side.",
+       "presc": [
+        "2x20m",
+        "2x20m",
+        "3x20m",
+        "2x20m"
+       ],
+       "rest": "45 s",
+       "log": true,
+       "short": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b973jya",
+   "name": "Block 2: Intensify",
+   "weeks": 4,
+   "effort": [
+    "Easy (4 left)",
+    "Steady (3 left)",
+    "Working (2 left)",
+    "Easy (4 left)"
+   ],
+   "sessions": [
+    {
+     "id": "sl9d4cf",
+     "name": "Session A",
+     "note": "Legs and pulling.",
+     "exercises": [
+      {
+       "id": "e7j7tof",
+       "code": "WU",
+       "name": "Warm-up (8 min)",
+       "cue": "SkiErg 3 min easy, then 1 round: world's greatest stretch x3/side, glute bridge x10, band pull-apart x15, pogo hops x15.",
+       "presc": [
+        "1 round",
+        "1 round",
+        "1 round",
+        "1 round"
+       ],
+       "rest": "",
+       "log": false,
+       "short": false
+      },
+      {
+       "id": "ehy2ybn",
+       "code": "1",
+       "name": "Standing long jump into countermovement jump",
+       "cue": "Jump as far as you can > jump vertically on landing",
+       "presc": [
+        "3x3",
+        "3x3",
+        "3x4",
+        "2x3"
+       ],
+       "rest": "60 s",
+       "log": false,
+       "short": false
+      },
+      {
+       "id": "e4t3syk",
+       "code": "2a",
+       "name": "Trap bar squat",
+       "cue": "Tall chest, drive feet into floor while keeping core brace (aggressive)",
+       "presc": [
+        "3x8",
+        "3x8",
+        "4x6",
+        "2x5"
+       ],
+       "rest": "",
+       "log": true,
+       "short": true
+      },
+      {
+       "id": "e0kp5fo",
+       "code": "2b",
+       "name": "Renegade row",
+       "cue": "Front plank position > hold and row one at a time (trunk does not move)",
+       "presc": [
+        "3x6",
+        "3x8",
+        "4x6",
+        "2x6"
+       ],
+       "rest": "60 s",
+       "log": true,
+       "short": true
+      },
+      {
+       "id": "eid3j38",
+       "code": "3a",
+       "name": "Loaded hip thrust",
+       "cue": "Brace core and tuck hips before starting each rep",
+       "presc": [
+        "3x10-15",
+        "3x10-15",
+        "3x10-15",
+        "2x10"
+       ],
+       "rest": "",
+       "log": true,
+       "short": true
+      },
+      {
+       "id": "el1plgo",
+       "code": "3b",
+       "name": "Reverse deficit lunge",
+       "cue": "Stand on two 10 kg bumper plates > reverse back into lunge where you sit into front knee",
+       "presc": [
+        "3x8",
+        "3x8",
+        "3x8",
+        "2x6"
+       ],
+       "rest": "60 s",
+       "log": true,
+       "short": true
+      },
+      {
+       "id": "eb0sahf",
+       "code": "4a",
+       "name": "Dead bug with gym ball",
+       "cue": "Low back stays pressed into the floor, breathe out as you reach. Reps are per side.",
+       "presc": [
+        "3x8",
+        "3x8",
+        "3x10",
+        "2x10"
+       ],
+       "rest": "",
+       "log": false,
+       "short": false
+      },
+      {
+       "id": "e8znbng",
+       "code": "4b",
+       "name": "Side plank hip dips",
+       "cue": "Straight line ear to ankle, top hip up.",
+       "presc": [
+        "3x30s",
+        "3x30s",
+        "3x30s",
+        "2x40s"
+       ],
+       "rest": "30 s",
+       "log": false,
+       "short": false
+      },
+      {
+       "id": "ehf3le5",
+       "code": "CD",
+       "name": "Cool-down",
+       "cue": "Bike 3 min easy, then stretch anything that feels tight.",
+       "presc": [
+        "3 min",
+        "3 min",
+        "3 min",
+        "3 min"
+       ],
+       "rest": "",
+       "log": false,
+       "short": false
+      }
+     ]
+    },
+    {
+     "id": "sfe3gpu",
+     "name": "Session B",
+     "note": "If you are swimming the same day, do this one before the pool and keep it crisp.",
+     "exercises": [
+      {
+       "id": "elzr87r",
+       "code": "WU",
+       "name": "Warm-up (8 min)",
+       "cue": "Assault bike 3 min easy, then 1 round: cat-camel x6, band external rotation x12/side, scap push-up x8, lateral lunge x5/side.",
+       "presc": [
+        "1 round",
+        "1 round",
+        "1 round",
+        "1 round"
+       ],
+       "rest": "",
+       "log": false,
+       "short": false
+      },
+      {
+       "id": "eiugrh7",
+       "code": "1",
+       "name": "Depth jump",
+       "cue": "Step off box, land and jump as high and as fast as possible",
+       "presc": [
+        "3x3",
+        "3x4",
+        "3x4",
+        "2x4"
+       ],
+       "rest": "60 s",
+       "log": true,
+       "short": false
+      },
+      {
+       "id": "eto3kxj",
+       "code": "2a",
+       "name": "Pause push-up",
+       "cue": "Flat on ground > control lower and pause for 1 sec before driving to top position (aggressive)",
+       "presc": [
+        "3x6",
+        "3x6",
+        "3x8",
+        "2x8-10"
+       ],
+       "rest": "",
+       "log": false,
+       "short": true
+      },
+      {
+       "id": "e14owh0",
+       "code": "2b",
+       "name": "Pull up (vary grip)",
+       "cue": "Pick grip and rip as many as you can! ",
+       "presc": [
+        "3x max",
+        "3x max",
+        "3x max",
+        "2x max"
+       ],
+       "rest": "60 s",
+       "log": true,
+       "short": true
+      },
+      {
+       "id": "er8gwew",
+       "code": "3a",
+       "name": "Cossack squat",
+       "cue": "Tall posture > maintain quality rep to rep and set to set",
+       "presc": [
+        "3x5",
+        "3x6",
+        "3x6-8",
+        "2x6"
+       ],
+       "rest": "",
+       "log": true,
+       "short": true
+      },
+      {
+       "id": "eo9qdv9",
+       "code": "3b",
+       "name": "Half-kneeling single-arm DB press",
+       "cue": "Ribs down, core braced",
+       "presc": [
+        "3x8",
+        "3x8",
+        "3x6",
+        "2x6"
+       ],
+       "rest": "60 s",
+       "log": true,
+       "short": false
+      },
+      {
+       "id": "etre1i5",
+       "code": "4a",
+       "name": "Bottoms-up KB carry",
+       "cue": "Push this one now!",
+       "presc": [
+        "3x15m",
+        "3x15m",
+        "3x20m",
+        "2x15m"
+       ],
+       "rest": "",
+       "log": true,
+       "short": false
+      },
+      {
+       "id": "ekwczt5",
+       "code": "4b",
+       "name": "Bench core rotations",
+       "cue": "Set up like you are about to do hip thrusts but hold weight above you and rotate while keeping hips high",
+       "presc": [
+        "3x6",
+        "3x8",
+        "3x8",
+        "2x8"
+       ],
+       "rest": "",
+       "log": true,
+       "short": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
